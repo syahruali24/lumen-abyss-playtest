@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#02060d" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2302060d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%235eead4'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2302060d'/%3E%3C/svg%3E" />
     <title>LUMEN ABYSS</title>
-    <script type="module" crossorigin src="./assets/index-9orBBg-g.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BDLuY-ac.css">
+    <script type="module" crossorigin src="./assets/index-BLOB1wiT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DtueSBpp.css">
   </head>
   <body>
     <div id="app">
@@ -17,17 +17,31 @@
         <p>Your light is your sight, your weapon, your life.</p>
         <button id="start">DIVE IN</button>
         <div class="hint" id="move-hint">MOVE WITH WASD OR ARROW KEYS</div>
+        <div class="best" id="best-line">BEST —</div>
       </div>
       <div id="hud" class="hidden">
         <div class="brand">LUMEN <b>ABYSS</b></div>
-        <div class="stats"><span>WAVE <b id="wave">01</b></span><span>GLOOM <b id="left">0</b></span><span>ORBS <b id="orbs">0</b></span><span>VITALS <b id="health">100</b></span></div>
+        <div class="stats"><span>WAVE <b id="wave">01</b></span><span>GLOOM <b id="left">0</b></span><span>ORBS <b id="orbs">0</b></span><span>SCORE <b id="score">0</b></span><span>VITALS <b id="health">100</b></span></div>
         <div class="health-track"><div id="health-fill"></div></div><div class="pulse-hint">CLICK · PULSE NOVA</div>
+        <div id="boss-bar" class="hidden"><div class="boss-label">LEVIATHAN</div><div class="boss-track"><div id="boss-fill"></div></div></div>
       </div>
       <div id="draft" class="screen hidden">
         <div class="eyebrow">The trench grows quiet</div>
         <h2 id="draft-title">CHOOSE YOUR LIGHT</h2>
         <p>Pick one upgrade to carry into the next wave.</p>
+        <div id="draft-score" class="draft-score"></div>
         <div id="draft-cards"></div>
+      </div>
+      <div id="over" class="screen hidden">
+        <div class="eyebrow">The dark takes the light</div>
+        <h1>LIGHT <span>FADED</span></h1>
+        <p>The trench is still waiting.</p>
+        <div class="final-stats">
+          <div>SCORE <b id="final-score">0</b></div>
+          <div>BEST <b id="final-best">0</b><span id="new-best" class="hidden">NEW BEST!</span></div>
+          <div>WAVE <b id="final-wave">01</b></div>
+        </div>
+        <div class="over-buttons"><button id="again">DIVE AGAIN</button><button id="to-menu" class="ghost">MENU</button></div>
       </div>
       <div id="touch-ui">
         <div id="stick"><div id="stick-knob"></div></div>
